@@ -1,0 +1,13 @@
+name: appwrite
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/63e0fef3-48c6-43fe-ac79-b5038545896a
+description: Build like a team of hundreds_
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
